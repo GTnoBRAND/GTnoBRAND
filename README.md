@@ -41,14 +41,6 @@ Junior **Java / Spring Boot** developer based in Uzbekistan 🇺🇿 and South K
 
 ## 🚀 Currently Working On
 
-### 📱 Telegram Ad-Posting & Scheduling Service
-A solo side project built as a **Spring Boot modular monolith** for scheduling and posting ads on Telegram.
-
-- Modular monolith architecture
-- Polling dispatcher with `FOR UPDATE SKIP LOCKED` for safe concurrent job processing
-- Redis-based distributed locking
-- Payment integration via **Click** (webhook-based)
-
 ### 🎓 LutorLMS — Learning Management System
 My main portfolio project — a deployed Spring Boot LMS built for Uzbek users.
 
