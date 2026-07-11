@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-# Hi, I'm Sensei
-
 Backend developer from Uzbekistan 🇺🇿️ and South Korea 🇰🇷️, working with **Java** and **Spring Boot**.
 Focused on building clean, scalable backend systems.
 
