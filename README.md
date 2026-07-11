@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Junior **Java / Spring Boot** developer based in Uzbekistan 🇺🇿, focused on building scalable backend systems and growing into enterprise-grade backend engineering.
+Junior **Java / Spring Boot** developer based in Uzbekistan 🇺🇿 and South Korea 🇰🇷️, focused on building scalable backend systems and growing into enterprise-grade backend engineering.
 
 ---
 
