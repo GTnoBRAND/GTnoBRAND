@@ -16,4 +16,3 @@ Focused on building clean, scalable backend systems.
 - A Telegram ad-posting and scheduling service (Spring Boot modular monolith)
 - **LutorLMS** — a learning management system for Uzbek users
 - Deepening my Core Java and Kafka knowledge
-- 
