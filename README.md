@@ -9,7 +9,7 @@ Focused on building clean, scalable backend systems.
 - **Backend:** Spring Boot, Spring Data JPA, Spring Security
 - **Data:** PostgreSQL, Redis, Flyway
 - **Infra:** Docker, Linux, Git
-- **Other:** Kafka, JWT, OAuth2
+- **Other:** JWT, OAuth2
 
 ### Currently working on
 
